@@ -1,0 +1,5 @@
+variant,beta,phi
+composite lambda 0.75, payroll x 0.0,0.0209,0.850
+composite lambda 0.75, payroll x 0.5,0.0210,0.848
+composite lambda 0.75, payroll x 1.0,0.0212,0.847
+composite lambda 0.75, payroll x 1.5,0.0214,0.845

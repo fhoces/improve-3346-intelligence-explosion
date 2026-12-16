@@ -1,0 +1,22 @@
+name,date,score,fill,colour,px,py
+Claude 3 Opus,2024-02-29,124.71,filled,public,163,1214
+Claude 3.5 Sonnet,2024-06-16,129.96,filled,public,334,1147
+Claude 3.5 Sonnet New,2024-10-10,133.18,filled,public,518,1106
+Claude 3.7 Sonnet,2025-02-19,141.72,filled,public,727,997
+Claude Opus 4,2025-05-19,144.78,filled,public,868,958
+Claude Sonnet 4.5,2025-09-22,147.76,filled,public,1068,920
+Claude Opus 4.5,2025-11-19,152.3,filled,public,1160,862
+Claude Opus 4.6,2026-01-24,157.24,filled,public,1265,799
+Mythos Preview Early,2026-02-24,162.34,filled,internal,1314,734
+Mythos Preview,2026-04-01,165.63,filled,internal,1371,692
+Mythos 5,2026-06-01,168.61,filled,public,1468,654
+Model 2 Early,2026-07-10,171.75,filled,internal,1529,614
+Model 2,2026-08-07,174.02,filled,internal,1574,585
+Model 3 Early,2026-09-09,176.37,filled,internal,1626,555
+Model 3,2026-09-22,177.0,filled,internal,1647,547
+Model 4,2026-09-25,178.64,filled,internal,1651,526
+Opus 4.7,2026-04-11,160.3,hollow,public,1387,760
+Opus 4.8,2026-05-19,163.44,hollow,public,1447,720
+Opus 5,2026-07-17,169.32,hollow,public,1541,645
+Mythos 5.1,2026-08-07,172.53,hollow,public,1574,604
+Opus 5.5,2026-09-09,174.65,hollow,public,1626,577

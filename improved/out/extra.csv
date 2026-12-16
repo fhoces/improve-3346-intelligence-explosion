@@ -1,0 +1,10 @@
+check,ours,published
+"F2 beta, six earlier points, R&D lambda 1",0.0634,0.064
+"F2 Model 4 prediction, actual inputs",171.6,171.6
+"F2 Model 4 prediction, earlier growth continued",168.4,163.7
+"F8 beta, ten later points, R&D lambda 1",0.0525,0.062
+"F3 multiplier, rd lambda 1.00",1.41,1.4
+"F8 break-model beta, R&D lambda 1",0.0572,0.057
+"F3 multiplier, rd lambda 0.75",1.65,1.6
+"F3 multiplier, comp lambda 0.75",1.98,2.0
+"F3 multiplier, tech lambda 0.75",2.26,2.3

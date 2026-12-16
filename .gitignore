@@ -1,0 +1,7 @@
+*.pdf
+*.png
+*.json
+*.html
+improved/inputs/appendix.txt
+improved/inputs/metr_page.txt
+__pycache__/

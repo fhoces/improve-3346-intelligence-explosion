@@ -1,0 +1,46 @@
+Checks, row 3346, 2026-12-16. Each line: ours against the authors (printed value), then the verdict.
+
+Input gates
+D1 markers: 16 filled (6 before 7 Oct 2025, 10 after) and 5 hollow, against 16 frontier and 5 excluded (appendix page 8): pass
+D2 scores: Claude 3 Opus 124.71 (124.7); Mythos Preview Early 162.34 (162.3); Model 4 178.64 (178.6): pass, each within 0.05
+D2 dates: Claude 3 Opus 2024-02-29 (window start 29 Feb 2024); Model 4 2026-09-25 (window end 25 Sep 2026): pass
+D3 two-line trend: 15.38 (15.37) and 29.32 (29.30) points a year, 149.7 (149.7) at the hinge, ratio 1.907 (1.9063): pass
+S1 annualized R&D: 3.554 (3.554) and 21.997 (21.997) billion, ratio 6.190 (6.19): pass
+S1 cumulative R&D from January 2024: 6.08 (6.05) and 27.34 (27.23) billion: recorded, 0.5 and 0.4 percent apart, not adjusted
+S1 January to September R&D: 3,594 (3,594) and 19,240 (19,240) million: pass
+S2 technical employment: 630 (about 630) and 1,954 (about 1,960), ratio 3.10 (3.10): pass
+Composite inputs: growth a year before and after the break, R&D 2.24 and 4.14 (2.2 and 4.1, post), computing proxy 2.12 and 4.57 (2.1 and 4.5, post), technical staff 2.58 and 2.48 (about 2.5 in both, post): pass; 60 percent of equity compensation 355 and 1,953 (355 and 1,953) by construction
+
+Table F1 (beta; phi; fitted acceleration), ours (printed)
+R&D, lambda = 1: beta 0.0466 (0.0467); phi 0.664 (0.66); acceleration 1.85 (1.85)
+R&D, lambda = 0.75: beta 0.0302 (0.0302); phi 0.782 (0.78); acceleration 1.84 (1.84)
+R&D six months earlier, lambda = 0.75: beta 0.0246 (0.0246); phi 0.823 (0.82); acceleration 1.78 (1.78)
+Computing and labor, lambda = 1: beta 0.0348 (0.0352); phi 0.749 (0.75); acceleration 1.82 (1.82)
+Computing and labor, lambda = 0.75: beta 0.0212 (0.0216); phi 0.847 (0.84); acceleration 1.81 (1.81)
+Computing and labor, lambda = 0.50: beta 0.0077 (0.0079); phi 0.945 (0.94); acceleration 1.81 (1.81)
+Technical workforce, lambda = 0.75: beta 0.0120 (0.0125); phi 0.914 (0.91); acceleration 1.81 (1.81)
+Starting stock implied by the R&D lambda 1 fit: 2.09 billion dollars before 2024 (the post: "the original $2.1 billion"): pass
+
+Other tables, ours (printed)
+F2 beta, six earlier points, R&D lambda 1: 0.0634 (0.064)
+F2 Model 4 prediction, actual inputs: 171.6 (171.6)
+F2 Model 4 prediction, earlier growth continued: 168.4 (163.7)
+F8 beta, ten later points, R&D lambda 1: 0.0525 (0.062)
+F3 multiplier, rd lambda 1.00: 1.41 (1.4)
+F8 break-model beta, R&D lambda 1: 0.0572 (0.057)
+F3 multiplier, rd lambda 0.75: 1.65 (1.6)
+F3 multiplier, comp lambda 0.75: 1.98 (2.0)
+F3 multiplier, tech lambda 0.75: 2.26 (2.3)
+F3 p-values (F test, our choice of test): 0.226 (0.23), 0.076 (0.08), 0.021 (0.02), 0.013 (0.009)
+Wild bootstrap 95 percent interval for phi, rd lambda 1.0: 0.63-0.70 (0.63-0.70)
+Wild bootstrap 95 percent interval for phi, comp lambda 0.75: 0.81-0.88 (0.81-0.88)
+
+Misses off the chain of the main output (diagnostics, not tuned):
+- F2 prediction with earlier input growth continued: 168.4 against 163.7. "Earlier growth rate" is not defined in the appendix; ours is the log-linear growth of the daily spending rate from 29 Feb 2024 to 7 Oct 2025. The prediction with actual inputs, which uses no such choice, matches (171.6).
+- F8 beta on the ten later points: 0.0525 against 0.062. The appendix does not say how the later-only fit treats the starting point; ours keeps t0 at 29 Feb 2024 with a free starting score.
+
+Main output, match rule fixed in the plan before running
+Decisive: composite lambda 0.75 phi 0.847 against 0.84, band 0.806 to 0.874, below one: MATCH (+0.8 percent; rounds to 0.85, not 0.84; inside the printed interval 0.81-0.88)
+Tier 1: R&D lambda 1 phi 0.664 against 0.66, band 0.634 to 0.686: MATCH (+0.6 percent; rounds to 0.66)
+Range of the main output: ours 0.664 to 0.945 against about 0.66 to 0.94: match
+Under rounding to the printed digits (an open ruling, since the 4 percent band is wide at 0.84): composite lambda 0.75, 0.847 rounds to 0.85, not 0.84: MISS; R&D lambda 1, 0.664 rounds to 0.66: MATCH.

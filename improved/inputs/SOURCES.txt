@@ -1,0 +1,25 @@
+Public inputs, fetched by script on 16 December 2026. Put them in improved/inputs/ before running.
+
+aeci-main.png
+  https://metr.org/assets/images/ai-rd-acceleration-assessment/aeci-main.png
+  sha256 3ebd60290a782ac8be636f9d80b90e4891568933a639670ebcb8daab6c984283
+  METR's chart of capability scores (AECI) of Anthropic models by date. code/digitize.py reads the markers off it.
+
+tomdash-personnel.json
+  https://raw.githubusercontent.com/METR/tom-dashboard/6d9c286f2722782c23b43fc58bbd54a1ac9a47cf/data/charts/personnel.json
+  sha256 f325a4a785ab20d993a4ec332cb18c642a1d37297350bfb3ca41ec581c55c8c7
+  Company-wide cash pay and stock-based compensation by period, annualized (a public secondary source).
+  Checked against the S-1 filings on 16 December 2026: see improved/out/s1_check.tsv.
+
+Typed in code/inputs.py (no file needed):
+  R&D expense by period, from the authors' online appendix (Appendix A), which takes it from Anthropic's Form S-1.
+  Technical employment anchors, from the authors' online appendix (Appendix B).
+
+Kept in this repository because they are our numbers:
+  aeci_points.csv: the 21 markers we read off the chart (name, date, score, filled or hollow).
+
+The filings, read in a browser (sec.gov refuses scripts without a declared user agent):
+  Form S-1, 26 October 2026: https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm
+  Form S-1/A, amendment 2: https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm
+The authors' online appendix (13 November 2026) is linked from the post:
+  https://aleximas.substack.com/p/are-we-approaching-an-intelligence

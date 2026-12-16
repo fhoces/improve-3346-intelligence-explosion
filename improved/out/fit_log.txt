@@ -1,0 +1,20 @@
+frontier points: 16, before break 6, after 10
+D3 hinge OLS: slope before 15.38 (15.37), after 29.32 (29.30), value at hinge 149.7 (149.7), ratio 1.907 (1.91)
+D2 Claude 3 Opus: 124.71 (124.7)
+D2 Mythos Preview Early: 162.34 (162.3)
+D2 Model 4: 178.64 (178.6)
+R&D, lambda = 1                          beta 0.0466 (0.0467)  phi 0.664 (0.66)  accel 1.85 (1.85)  a0 124.83 rmse 1.12 stock at t0 2.46 bn, of which before 2024 2.09 bn
+R&D, lambda = 0.75                       beta 0.0302 (0.0302)  phi 0.782 (0.78)  accel 1.84 (1.84)  a0 124.90 rmse 1.15 
+R&D six months earlier, lambda = 0.75    beta 0.0246 (0.0246)  phi 0.823 (0.82)  accel 1.78 (1.78)  a0 125.79 rmse 1.64 
+Computing and labor, lambda = 1          beta 0.0348 (0.0352)  phi 0.749 (0.75)  accel 1.82 (1.82)  a0 125.44 rmse 1.26 
+Computing and labor, lambda = 0.75       beta 0.0212 (0.0216)  phi 0.847 (0.84)  accel 1.81 (1.81)  a0 125.39 rmse 1.28 
+Computing and labor, lambda = 0.50       beta 0.0077 (0.0079)  phi 0.945 (0.94)  accel 1.81 (1.81)  a0 125.35 rmse 1.31 
+Technical workforce, lambda = 0.75       beta 0.0120 (0.0125)  phi 0.914 (0.91)  accel 1.81 (1.81)  a0 126.09 rmse 1.43 
+F2 six earlier points, R&D lambda 1: beta 0.0634 (about 0.064); Model 4 predicted 171.6 with actual inputs (171.6), 168.4 with earlier growth continued (163.7); observed 178.6 (178.6)
+F8 ten later points, R&D lambda 1: beta 0.0525 (0.062)
+F3 break model rd lambda 1.00: multiplier 1.41 (1.4), beta 0.0572, F-test p 0.226
+F3 break model rd lambda 0.75: multiplier 1.65 (1.6), beta 0.0456, F-test p 0.076
+F3 break model comp lambda 0.75: multiplier 1.98 (2.0), beta 0.0427, F-test p 0.021
+F3 break model tech lambda 0.75: multiplier 2.26 (2.3), beta 0.0382, F-test p 0.013
+wild bootstrap rd lambda 1.00, 999 draws: phi 95% interval 0.63-0.70
+wild bootstrap comp lambda 0.75, 999 draws: phi 95% interval 0.81-0.88

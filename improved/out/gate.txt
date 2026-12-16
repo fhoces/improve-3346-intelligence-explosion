@@ -1,0 +1,8 @@
+Gate, 2026-12-16 (this agent; earlier searches by the intake, the reading and the coordinating agent are in the wiki and the launch message)
+- GitHub users "imas": accounts found (imas = an idol fan club, imasahiro and others) are not Alex Imas; no repository of the author. Result: none.
+- GitHub users "garicano": garicano (2 repos: hpc-python, TEST), jgaricano (1 repo); none on this subject. Result: none.
+- GitHub repositories "ideas harder to find AI", "intelligence explosion phi": 0 results each.
+- Harvard Dataverse search "Garicano Imas": 3,074 hits from an OR search, top five unrelated replication datasets; "intelligence explosion": 0 hits. Result: none.
+- Third party, not the authors: METR/tom-dashboard (public GitHub repository of METR) holds charts that cite the post and the S-1 (R&D by period, personnel cost, a growth-factor chart naming Imas and Garicano). It holds no AECI capability scores. Used only as a secondary source of company-wide personnel cost for the composite (tier 2).
+- Not retried: sec.gov (refused at intake), Garicano's own site (did not answer to the coordinating agent).
+Verdict: no code or data of the authors found. Build goes ahead.
