@@ -4,6 +4,8 @@ Post of 13 November 2026, updated 2 December 2026, with the online appendix of 1
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 29 December 2026: 5 of 6.** The census project's match rule changed that day to within 10 percent of the printed number, with no rounding condition; see the note of that date at the end of the report. 29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
 This repository holds the code of one improvement made by the census of quantitative analyses of AI and the US economy.
 It was carried out on 16 December 2026. It holds code and our results, not the input files: they are public, and
 `improved/inputs/SOURCES.txt` gives their addresses and hashes.

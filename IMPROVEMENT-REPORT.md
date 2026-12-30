@@ -6,7 +6,7 @@
 | Authors | Alex Imas and Luis Garicano, 2026 |
 | Version used | Post of 13 November 2026, updated 2 December 2026, with the online appendix of 13 November 2026 |
 | Census score before | 2 of 6: the method is described step by step, but no code or data were published |
-| Census score after | 4 of 6 since 29 December 2026 (runs, does not match): code written by the census project from the appendix, inputs as printed; the central value, 0.847 against 0.84 in Table F1, is within 4 percent but does not round to the printed digits. Filed at 5 on 16 December 2026 (note of 29 December 2026 below); marks "our code", "capability scores read off METR's public chart", "R&D spending as printed (checked against the S-1)", "payroll split ours" |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6 since 29 December 2026 (runs, does not match): code written by the census project from the appendix, inputs as printed; the central value, 0.847 against 0.84 in Table F1, is within 4 percent but does not round to the printed digits. Filed at 5 on 16 December 2026 (note of 29 December 2026 below); marks "our code", "capability scores read off METR's public chart", "R&D spending as printed (checked against the S-1)", "payroll split ours" |
 | Date | 16 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol; the S-1 read by the project lead's browser |
 | Cost | About 12 dollars at list prices: 7.22 for the implementer (search, plan, code and checks) and about 5 for the coordinating agent (launch, rerun, reading the S-1, filing) |
@@ -80,3 +80,9 @@ Four commands in the README.
 `original/README.md`: what the authors published. `improved/code/`: the four scripts. `improved/out/`: Table F1, the
 other fits, the bootstrap, the payroll diagnostics, the checks, the choices, the search for the authors' files and the
 check against the S-1. `improved/inputs/aeci_points.csv`: the scores we read off the chart.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 0.847 against the printed 0.84 is 0.8 percent above: a match. The study is back at 5 of 6, its filed level, after the full match rule moved it to 4 earlier on 29 December 2026 (note above).
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
