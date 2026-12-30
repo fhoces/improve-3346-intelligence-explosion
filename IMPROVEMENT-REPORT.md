@@ -6,10 +6,20 @@
 | Authors | Alex Imas and Luis Garicano, 2026 |
 | Version used | Post of 13 November 2026, updated 2 December 2026, with the online appendix of 13 November 2026 |
 | Census score before | 2 of 6: the method is described step by step, but no code or data were published |
-| Census score after | 5 of 6: code written by the census project from the appendix, inputs as printed, matches Table F1 (0.847 against 0.84 for the central value); marks "our code", "capability scores read off METR's public chart", "R&D spending as printed (checked against the S-1)", "payroll split ours" |
+| Census score after | 4 of 6 since 29 December 2026 (runs, does not match): code written by the census project from the appendix, inputs as printed; the central value, 0.847 against 0.84 in Table F1, is within 4 percent but does not round to the printed digits. Filed at 5 on 16 December 2026 (note of 29 December 2026 below); marks "our code", "capability scores read off METR's public chart", "R&D spending as printed (checked against the S-1)", "payroll split ours" |
 | Date | 16 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol; the S-1 read by the project lead's browser |
 | Cost | About 12 dollars at list prices: 7.22 for the implementer (search, plan, code and checks) and about 5 for the coordinating agent (launch, rerun, reading the S-1, filing) |
+
+## Note of 29 December 2026: the level under the full match rule
+
+On 29 December 2026 the project lead ruled that every improvement is scored by the full match rule of the census project: within
+4 percent of the printed number in the same direction, and, when the printed number has one or two digits, it must also round to the
+printed digits. The rule fixed before this run asked only for the 4 percent band. The central value, 0.847, is 0.8 percent above the
+printed 0.84 but rounds to 0.85, so under the full rule it is a miss, and the study moves from 5 to 4 of 6 (the chain runs, the number
+does not match). Five of the other six rows of Table F1 round to their printed values; the composite at lambda 0.5 (0.945 against 0.94)
+does not. The payroll sensitivity of section 6 keeps the central value between 0.845 and 0.850, all of which round to 0.85. Nothing in
+the code or the outputs changed.
 
 ## 1. Summary
 The post asks whether AI research at a frontier lab is speeding up in a way that points to an intelligence explosion.
@@ -18,7 +28,7 @@ Its main output is phi, the parameter of a research production function that say
 the estimate on R&D spending alone is 0.66 (Table F1 of the online appendix). The authors published no code and no
 data. This repository builds the inputs from public sources and fits the model as the appendix describes it. All
 seven rows of Table F1 come out within 0.007 of the printed phi: 0.847 for the central value and 0.664 for R&D alone.
-The study moves from 2 to 5 of 6.
+The study moved from 2 to 5 of 6 on 16 December 2026; since 29 December 2026, under the full match rule, it is 4 of 6.
 
 ## 2. What the authors published
 A post and an 8-page online appendix with the equations, the estimation steps and the results tables. No code, no

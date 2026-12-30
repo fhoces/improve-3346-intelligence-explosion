@@ -7,6 +7,8 @@ Post of 13 November 2026, updated 2 December 2026, with the online appendix of 1
 This repository holds the code of one improvement made by the census of quantitative analyses of AI and the US economy.
 It was carried out on 16 December 2026. It holds code and our results, not the input files: they are public, and
 `improved/inputs/SOURCES.txt` gives their addresses and hashes.
+The central value, 0.847 against the printed 0.84, is within 4 percent but does not round to the printed digits: since
+29 December 2026 the study scores 4 of 6 (runs, does not match), not 5; see the note of that date in the report.
 
 ## What is original and what is improved
 
