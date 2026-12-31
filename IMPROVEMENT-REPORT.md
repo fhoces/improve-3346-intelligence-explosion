@@ -28,7 +28,7 @@ Its main output is phi, the parameter of a research production function that say
 the estimate on R&D spending alone is 0.66 (Table F1 of the online appendix). The authors published no code and no
 data. This repository builds the inputs from public sources and fits the model as the appendix describes it. All
 seven rows of Table F1 come out within 0.007 of the printed phi: 0.847 for the central value and 0.664 for R&D alone.
-The study moved from 2 to 5 of 6 on 16 December 2026; since 29 December 2026, under the full match rule, it is 4 of 6.
+The study moved from 2 to 5 of 6 on 16 December 2026; on 29 December 2026, under the full match rule, it was 4 of 6 for some hours, and it is 5 of 6 since (notes of 29 and 31 December 2026).
 
 ## 2. What the authors published
 A post and an 8-page online appendix with the equations, the estimation steps and the results tables. No code, no
@@ -86,3 +86,9 @@ check against the S-1. `improved/inputs/aeci_points.csv`: the scores we read off
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 0.847 against the printed 0.84 is 0.8 percent above: a match. The study is back at 5 of 6, its filed level, after the full match rule moved it to 4 earlier on 29 December 2026 (note above).
 
 29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
+## Note of 31 December 2026: the level of the study
+
+The levels stated in this repository were compared with the census on this date and corrected. Nothing in the code or the results changed. This repository still said in one place that the study scores 4 of 6 with this improvement. That held for some hours on 29 December 2026.
+
+31 December 2026: as published 2 of 6; with this improvement 5 of 6.
